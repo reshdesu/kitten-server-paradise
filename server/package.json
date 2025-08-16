@@ -1,0 +1,14 @@
+{
+  "name": "sd-webui-auth-server-debug",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "session-auth-server.js",
+  "scripts": {
+    "start": "node session-auth-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "jsonwebtoken": "^9.0.0"
+  }
+}
