@@ -1,0 +1,21 @@
+[Unit]
+Description=Kitten Server Paradise Frontend
+Documentation=https://github.com/your-repo
+After=network.target
+
+[Service]
+Type=simple
+User=yamanik
+WorkingDirectory=/home/yamanik/js-projects/kitten-server-paradise
+Environment=NODE_ENV=development
+Environment=PATH=/home/yamanik/.nvm/versions/node/v22.18.0/bin:/home/yamanik/.local/share/pnpm:/usr/bin:/usr/local/bin
+Environment=HOME=/home/yamanik
+ExecStart=/home/yamanik/.local/share/pnpm/pnpm dev
+Restart=always
+RestartSec=10
+StandardOutput=syslog
+StandardError=syslog
+SyslogIdentifier=kitten-frontend
+
+[Install]
+WantedBy=multi-user.target

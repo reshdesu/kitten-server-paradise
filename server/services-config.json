@@ -1,0 +1,77 @@
+{
+  "services": [
+    {
+      "id": "stable-diffusion",
+      "name": "Stable Diffusion WebUI",
+      "description": "AI image generation with integrated auth",
+      "url": "/stable-diffusion-webui/",
+      "icon": "🐱‍🎨",
+      "authType": "inherit",
+      "category": "AI",
+      "enabled": true,
+      "healthCheck": {
+        "type": "http",
+        "endpoint": "http://localhost:7860"
+      }
+    },
+    {
+      "id": "immich",
+      "name": "Immich",
+      "description": "Self-hosted photo and video management",
+      "url": "https://immich.yamanik-psyd",
+      "icon": "🐱‍💻",
+      "authType": "external",
+      "category": "Storage",
+      "enabled": true,
+      "healthCheck": {
+        "type": "http",
+        "endpoint": "https://immich.yamanik-psyd/api/server-info"
+      }
+    },
+    {
+      "id": "plex",
+      "name": "Plex Media Server",
+      "description": "Media streaming server",
+      "url": "http://localhost:32400/web",
+      "port": 32400,
+      "icon": "🐱‍🎭",
+      "authType": "external",
+      "category": "Media",
+      "enabled": false,
+      "healthCheck": {
+        "type": "http",
+        "endpoint": "http://localhost:32400/identity"
+      }
+    },
+    {
+      "id": "jellyfin",
+      "name": "Jellyfin",
+      "description": "Free media streaming server",
+      "url": "http://localhost:8096",
+      "port": 8096,
+      "icon": "😽",
+      "authType": "external",
+      "category": "Media",
+      "enabled": false,
+      "healthCheck": {
+        "type": "http",
+        "endpoint": "http://localhost:8096/health"
+      }
+    },
+    {
+      "id": "portainer",
+      "name": "Portainer",
+      "description": "Docker container management",
+      "url": "http://localhost:9000",
+      "port": 9000,
+      "icon": "🐱‍👤",
+      "authType": "external",
+      "category": "Other",
+      "enabled": false,
+      "healthCheck": {
+        "type": "http",
+        "endpoint": "http://localhost:9000/api/status"
+      }
+    }
+  ]
+}

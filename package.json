@@ -1,7 +1,7 @@
 {
-  "name": "sd-webui-login-nextjs",
-  "version": "1.0.0",
-  "description": "Next.js login page for Stable Diffusion WebUI Docker",
+  "name": "kitten-server-paradise",
+  "version": "2.0.0",
+  "description": "A colorful, rainbow-themed home server dashboard with adorable kitten aesthetics",
   "scripts": {
     "dev": "next dev -p 3000",
     "build": "next build",

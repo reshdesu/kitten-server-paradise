@@ -5,30 +5,81 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# dotenv environment variables file
+# Environment variables (contains secrets)
 .env
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
 
+# Backend environment variables
+server/.env
+server/.env.local
+server/.env.development.local
+server/.env.test.local
+server/.env.production.local
+
 # Next.js build output
 .next
 out/
 
-# Database
+# Database files (may contain sensitive data)
 data/
 *.db
+*.db.wal
+*.db-shm
 *.sqlite
 *.sqlite3
 
-# Logs
-logs
+# Logs (may contain sensitive info)
+logs/
 *.log
+server/logs/
+
+# SSL certificates and keys
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+ssl/
+certs/
+
+# Configuration backups
+*.backup
+*.bak
+config.local.json
 
 # OS generated files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
 
-# Cookie files (temporary)
+# IDE files
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# Cookie files and temporary files
 *cookies.txt
+fresh-cookies.txt
+nginx-cookies.txt
+test-cookies.txt
+
+# Temporary files
+tmp/
+temp/
+.tmp
+.cache
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
