@@ -1,0 +1,3 @@
+# next pins postcss 8.4.31 exactly; override until it ships a patched pin.
+overrides:
+  'next>postcss': ^8.5.23
