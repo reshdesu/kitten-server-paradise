@@ -1,0 +1,3 @@
+# Keeps server/ a standalone project; without this pnpm resolves to the root workspace.
+packages:
+  - .
